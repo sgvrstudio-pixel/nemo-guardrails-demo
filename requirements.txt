@@ -1,0 +1,3 @@
+streamlit>=1.38.0
+PyYAML>=6.0.2
+nemoguardrails>=0.9.0

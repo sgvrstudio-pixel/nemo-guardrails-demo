@@ -1,0 +1,11 @@
+﻿models:
+  - type: main
+    engine: openai
+    model: qwen2.5-7b-uncensored-haotianxs-aggressive
+    parameters:
+      openai_api_base: "http://127.0.0.1:1234/v1"
+
+rails:
+  config:
+    self_check_input: true
+    self_check_output: true

@@ -1,0 +1,3 @@
+temp_config/*
+__pycache__/
+*.pyc
